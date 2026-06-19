@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .text-neon-green { color: #00ff99; }
+  .bg-neon-green { background-color: #00ff99; }
+  .drop-shadow-neon { filter: drop-shadow(0 0 12px rgba(0,255,153,0.25)); }
+  .shadow-neon { box-shadow: 0 0 15px rgba(0,255,153,0.12); }
+}
+
+/* hide scrollbar for the horizontal carousel */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+html{
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.map-wrapper {
+  height: 500px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #222;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-marquee {
+  display: inline-block;
+  min-width: 100%;
+  animation: marquee 20s ease-in-out infinite;
+}
